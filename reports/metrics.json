@@ -1,0 +1,17 @@
+{
+  "logistic_regression": {
+    "cv_roc_auc_mean": 0.769,
+    "cv_roc_auc_std": 0.053,
+    "test_roc_auc": 0.806,
+    "test_pr_auc": 0.633
+  },
+  "xgboost": {
+    "cv_roc_auc_mean": 0.796,
+    "cv_roc_auc_std": 0.036,
+    "test_roc_auc": 0.791,
+    "test_pr_auc": 0.631,
+    "cost_optimal_threshold": 0.15,
+    "test_cost_at_threshold": 116,
+    "test_cost_at_0.5": 138
+  }
+}
